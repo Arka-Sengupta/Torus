@@ -1,0 +1,32 @@
+{
+  "name": "@torus/transfer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@torus/core": "workspace:*",
+    "@torus/protocol": "workspace:*",
+    "node-datachannel": "^0.33.7",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@torus/signaling": "workspace:*",
+    "@types/node": "^22.15.3",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
